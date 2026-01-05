@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Agriconnect Design System - Agricultural Theme
+   Primary: Forest Green (#228B22) - HSL: 120 61% 34%
+   Secondary: Golden Yellow (#FFD700) - HSL: 51 100% 50%
+   Accent: Sky Blue (#87CEEB) - HSL: 197 71% 73%
+*/
+
+@layer base {
+  :root {
+    /* Agricultural Theme - Light Mode */
+    --background: 85 25% 97%;
+    --foreground: 120 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 30% 15%;
+
+    /* Forest Green Primary */
+    --primary: 120 61% 34%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Golden Yellow Secondary */
+    --secondary: 51 100% 50%;
+    --secondary-foreground: 120 30% 15%;
+
+    /* Muted earth tones */
+    --muted: 85 20% 92%;
+    --muted-foreground: 120 10% 40%;
+
+    /* Sky Blue Accent */
+    --accent: 197 71% 73%;
+    --accent-foreground: 120 30% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 20% 85%;
+    --input: 120 20% 85%;
+    --ring: 120 61% 34%;
+
+    --radius: 0.75rem;
+
+    /* Custom agricultural tokens */
+    --earth: 30 30% 25%;
+    --earth-foreground: 0 0% 100%;
+    --harvest: 35 80% 55%;
+    --harvest-foreground: 0 0% 100%;
+    --sky: 197 71% 73%;
+    --sky-foreground: 197 71% 20%;
+    --leaf: 120 45% 45%;
+    --leaf-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(120 61% 34%), hsl(120 45% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(51 100% 50%), hsl(35 80% 55%));
+    --gradient-accent: linear-gradient(135deg, hsl(197 71% 73%), hsl(197 71% 60%));
+    --gradient-hero: linear-gradient(180deg, hsl(120 61% 34% / 0.9), hsl(120 45% 25% / 0.95));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px hsl(120 30% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(120 30% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(120 30% 15% / 0.1);
+    --shadow-glow: 0 0 20px hsl(120 61% 34% / 0.3);
+
+    --sidebar-background: 85 25% 97%;
+    --sidebar-foreground: 120 30% 15%;
+    --sidebar-primary: 120 61% 34%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 197 71% 73%;
+    --sidebar-accent-foreground: 120 30% 15%;
+    --sidebar-border: 120 20% 85%;
+    --sidebar-ring: 120 61% 34%;
+  }
+
+  .dark {
+    /* Agricultural Theme - Dark Mode */
+    --background: 120 20% 8%;
+    --foreground: 85 20% 95%;
+
+    --card: 120 20% 12%;
+    --card-foreground: 85 20% 95%;
+
+    --popover: 120 20% 12%;
+    --popover-foreground: 85 20% 95%;
+
+    /* Forest Green Primary - brighter for dark mode */
+    --primary: 120 55% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Golden Yellow Secondary */
+    --secondary: 51 90% 45%;
+    --secondary-foreground: 120 20% 8%;
+
+    /* Muted dark earth tones */
+    --muted: 120 15% 18%;
+    --muted-foreground: 85 15% 65%;
+
+    /* Sky Blue Accent - adjusted for dark */
+    --accent: 197 60% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 15% 25%;
+    --input: 120 15% 25%;
+    --ring: 120 55% 45%;
+
+    /* Custom agricultural tokens - dark mode */
+    --earth: 30 25% 35%;
+    --earth-foreground: 0 0% 100%;
+    --harvest: 35 70% 50%;
+    --harvest-foreground: 0 0% 100%;
+    --sky: 197 60% 55%;
+    --sky-foreground: 0 0% 100%;
+    --leaf: 120 45% 40%;
+    --leaf-foreground: 0 0% 100%;
+
+    /* Dark mode shadows */
+    --shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 20px hsl(120 55% 45% / 0.4);
+
+    --sidebar-background: 120 20% 10%;
+    --sidebar-foreground: 85 20% 95%;
+    --sidebar-primary: 120 55% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 197 60% 55%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 120 15% 25%;
+    --sidebar-ring: 120 55% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Mobile-first touch targets */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+
+  /* High contrast for outdoor visibility */
+  .high-contrast {
+    @apply contrast-125;
+  }
+}
